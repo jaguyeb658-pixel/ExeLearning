@@ -1,0 +1,1502 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260527125651S8CLXJ</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202605271256511PIJ67</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>LOS ANIMALES Y SUS HÁBITATS</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Aprendemos sobre los animales</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Julia Aguilera Yébenes</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>En esta Situación de Aprendizaje el alumnado investigará diferentes animales, sus características, alimentación y hábitats mediante actividades cooperativas y herramientas digitales. El producto final consistirá en la creación de una presentación interactiva en Canva.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779189254496</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1779188260897-cfhgqgq73</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PORTADA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PORTADA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779188260897-cfhgqgq73</odePageId>
+      <odeBlockId>block-1779189302493-42l5htz6p</odeBlockId>
+      <blockName>LOS ANIMALES</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779188260897-cfhgqgq73</odePageId>
+          <odeBlockId>block-1779189302493-42l5htz6p</odeBlockId>
+          <odeIdeviceId>idevice-1779189302490-rs5hkbvn2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>LOS ANIMALES, CARACTERÍSTICAS Y SUS HÁBITATS.</strong></p>
+<p>3º EDUCACIÓN PRIMARIA</p>
+<p>Lengua Castellana y Literatura</p>
+<p>Conocimiento del Medio Natural, Social y Cultural.</p>
+<p></p>
+<p><em>"Vamos a convertirnos en exploradores de animales para descubrir cómo viven, qué comen y dónde habitan.”</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779189302490-rs5hkbvn2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>LOS ANIMALES, CARACTERÍSTICAS Y SUS HÁBITATS.</strong></p>\n<p>3º EDUCACIÓN PRIMARIA</p>\n<p>Lengua Castellana y Literatura</p>\n<p>Conocimiento del Medio Natural, Social y Cultural.</p>\n<p></p>\n<p><em>\"Vamos a convertirnos en exploradores de animales para descubrir cómo viven, qué comen y dónde habitan.”</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779188033822-nn61e9le8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRESENTACIÓN </pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779188033822-nn61e9le8</odePageId>
+      <odeBlockId>block-1779188045895-o0fewufnd</odeBlockId>
+      <blockName>PRESENTACIÓN</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779188033822-nn61e9le8</odePageId>
+          <odeBlockId>block-1779188045895-o0fewufnd</odeBlockId>
+          <odeIdeviceId>idevice-1779188045893-uoofcj2js</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>¿Qué vamos a aprender?</strong></p>
+<ul>
+<li>Clasificar animales según sus características.</li>
+<li>Identificar diferentes hábitats.</li>
+<li>Conocer la alimentación y reproducción de distintos animales.</li>
+<li>Buscar y seleccionar información digital.</li>
+<li>Trabajar de forma cooperativa.</li>
+<li>Utilizar herramientas digitales de forma segura y responsable.</li>
+</ul>
+<p><br /></p>
+<p><strong>PRODUCTO FINAL:</strong></p>
+<p>“Elaboraremos una presentación digital en Canva sobre un animal y su hábitat.”</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779188045893-uoofcj2js","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>¿Qué vamos a aprender?</strong></p>\n<ul>\n<li>Clasificar animales según sus características.</li>\n<li>Identificar diferentes hábitats.</li>\n<li>Conocer la alimentación y reproducción de distintos animales.</li>\n<li>Buscar y seleccionar información digital.</li>\n<li>Trabajar de forma cooperativa.</li>\n<li>Utilizar herramientas digitales de forma segura y responsable.</li>\n</ul>\n<p><br /></p>\n<p><strong>PRODUCTO FINAL:</strong></p>\n<p>“Elaboraremos una presentación digital en Canva sobre un animal y su hábitat.”</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779189471688-fvj0sftzr</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>NORMAS DIGITALES Y SEGURIDAD</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>NORMAS DIGITALES Y SEGURIDAD</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779189471688-fvj0sftzr</odePageId>
+      <odeBlockId>block-1779189473591-dkn5gqvb4</odeBlockId>
+      <blockName>NORMAS DIGITALES Y SEGURIDAD</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779189471688-fvj0sftzr</odePageId>
+          <odeBlockId>block-1779189473591-dkn5gqvb4</odeBlockId>
+          <odeIdeviceId>idevice-1779189473589-zd196je9m</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Uso responsable de internet</strong><br /></p>
+<ul>
+<li>No compartir datos personales.</li>
+<li>Pedir ayuda si aparece algo extraño.</li>
+<li>Respetar a los compañeros.</li>
+<li>Utilizar imágenes seguras.</li>
+</ul>
+<p><strong>Normas de clase digital</strong></p>
+<ul>
+<li>Cuidamos los dispositivos.</li>
+<li>Trabajamos en equipo.</li>
+<li>Navegamos solo en páginas autorizadas.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779189473589-zd196je9m","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Uso responsable de internet</strong><br /></p>\n<ul>\n<li>No compartir datos personales.</li>\n<li>Pedir ayuda si aparece algo extraño.</li>\n<li>Respetar a los compañeros.</li>\n<li>Utilizar imágenes seguras.</li>\n</ul>\n<p><strong>Normas de clase digital</strong></p>\n<ul>\n<li>Cuidamos los dispositivos.</li>\n<li>Trabajamos en equipo.</li>\n<li>Navegamos solo en páginas autorizadas.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779189699138-yu0io5ldf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRODUCTO FINAL</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779189699138-yu0io5ldf</odePageId>
+      <odeBlockId>block-1779189700706-6qzjb5yiz</odeBlockId>
+      <blockName>PRODUCTO FINAL</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779189699138-yu0io5ldf</odePageId>
+          <odeBlockId>block-1779189700706-6qzjb5yiz</odeBlockId>
+          <odeIdeviceId>idevice-1779189700705-ultgnpamk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Objetivo</strong>: El objetivo es que el alumnado sea capaz de investigar información básica sobre los animales, organizarla y expresarla de forma clara y visual, desarrollando tanto la competencia digital como la competencia lingüística (lectura, selección de información y expresión escrita).</p>
+<p><strong>Justificación</strong>:</p>
+<p>Versatilidad: Canva permite crear infografías de forma sencilla, combinando texto breve e imágenes, lo que facilita trabajar contenidos de Ciencias y Lengua de manera integrada.<br /><strong></strong></p>
+<p><strong>Adecuación a la edad</strong>: su uso es intuitivo y visual, ideal para alumnado de 8-9 años con un nivel inicial de competencia digital.<br />Accesibilidad: en el centro contamos con dispositivos y conexión a Internet, y la herramienta no requiere instalación.<br /></p>
+<p><strong>Apoyo al aprendizaje lingüístico:</strong> obliga al alumnado a sintetizar información, usar vocabulario específico (mamífero, herbívoro, hábitat…) y construir frases simples y correctas.<br />Inclusión y atención a la diversidad: el uso de imágenes e iconos facilita la comprensión a alumnado con dificultades lectoras o distintos ritmos de aprendizaje.<br /></p>
+<p><strong>Aplicación en el aula:</strong><br />El alumnado trabajará en pequeños grupos investigando un animal. Posteriormente, elaborará una infografía que incluya:</p>
+<ul>
+<li>Clasificación (vertebrado/invertebrado, tipo de animal)</li>
+<li>Hábitat</li>
+<li>Alimentación</li>
+<li>Características principales</li>
+<li>Finalmente, se realizará una exposición oral apoyándose en la infografía creada.</li>
+</ul>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779189700705-ultgnpamk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Objetivo</strong>: El objetivo es que el alumnado sea capaz de investigar información básica sobre los animales, organizarla y expresarla de forma clara y visual, desarrollando tanto la competencia digital como la competencia lingüística (lectura, selección de información y expresión escrita).</p>\n<p><strong>Justificación</strong>:</p>\n<p>Versatilidad: Canva permite crear infografías de forma sencilla, combinando texto breve e imágenes, lo que facilita trabajar contenidos de Ciencias y Lengua de manera integrada.<br /><strong></strong></p>\n<p><strong>Adecuación a la edad</strong>: su uso es intuitivo y visual, ideal para alumnado de 8-9 años con un nivel inicial de competencia digital.<br />Accesibilidad: en el centro contamos con dispositivos y conexión a Internet, y la herramienta no requiere instalación.<br /></p>\n<p><strong>Apoyo al aprendizaje lingüístico:</strong> obliga al alumnado a sintetizar información, usar vocabulario específico (mamífero, herbívoro, hábitat…) y construir frases simples y correctas.<br />Inclusión y atención a la diversidad: el uso de imágenes e iconos facilita la comprensión a alumnado con dificultades lectoras o distintos ritmos de aprendizaje.<br /></p>\n<p><strong>Aplicación en el aula:</strong><br />El alumnado trabajará en pequeños grupos investigando un animal. Posteriormente, elaborará una infografía que incluya:</p>\n<ul>\n<li>Clasificación (vertebrado/invertebrado, tipo de animal)</li>\n<li>Hábitat</li>\n<li>Alimentación</li>\n<li>Características principales</li>\n<li>Finalmente, se realizará una exposición oral apoyándose en la infografía creada.</li>\n</ul>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779189942790-jsay6qg6w</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CURACIÓN DE CONTENIDOS (ALUMNADO)</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CURACIÓN DE CONTENIDOS (ALUMNADO)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>CURACIÓN DE CONTENIDOS (ALUMNADO)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779189942790-jsay6qg6w</odePageId>
+      <odeBlockId>block-1779189945168-wbgr86ouh</odeBlockId>
+      <blockName>CURACIÓN DE CONTENIDOS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779189942790-jsay6qg6w</odePageId>
+          <odeBlockId>block-1779189945168-wbgr86ouh</odeBlockId>
+          <odeIdeviceId>idevice-1779189945167-gylz48on5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>AQUÍ TENEIS MATERIAL QUE OS VA A SERVIR DE GUÍA PARA ENCONTRAR INFORMACIÓN PARA ELABORAR EL PROYECTO</p>
+<p><a href="https://padlet.com/jaguyeb658/animales-x48ivm62s8jgi4bb" title="">ACCESO A PADLET</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779189945167-gylz48on5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>AQUÍ TENEIS MATERIAL QUE OS VA A SERVIR DE GUÍA PARA ENCONTRAR INFORMACIÓN PARA ELABORAR EL PROYECTO</p>\n<p><a href=\"https://padlet.com/jaguyeb658/animales-x48ivm62s8jgi4bb\" title=\"\">ACCESO A PADLET</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779190098240-uf6wro5em</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CURACIÓN DE CONTENIDOS (DOCENTES)</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CURACIÓN DE CONTENIDOS (DOCENTES)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779190098240-uf6wro5em</odePageId>
+      <odeBlockId>block-1779190099678-eqbte5cyg</odeBlockId>
+      <blockName>CURACIÓN DE CONTENIDOS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779190098240-uf6wro5em</odePageId>
+          <odeBlockId>block-1779190099678-eqbte5cyg</odeBlockId>
+          <odeIdeviceId>idevice-1779190099675-glk75c6ug</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>MATERIALES Y RECURSOS ÚTILES PARA EL PROFESORADO</p>
+<p><a href="https://www.symbaloo.com/shared/AAAAASrgeK0AA41-5Egpmg==" title="">ACCESO A SYMBALOO</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779190099675-glk75c6ug","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>MATERIALES Y RECURSOS ÚTILES PARA EL PROFESORADO</p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAASrgeK0AA41-5Egpmg==\" title=\"\">ACCESO A SYMBALOO</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779190170744-gu7mek6qr</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>LÍNEA TEMPORAL</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LÍNEA TEMPORAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779190170744-gu7mek6qr</odePageId>
+      <odeBlockId>block-1779790282485-951kb956r</odeBlockId>
+      <blockName>LÍNEA TEMPORAL</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779190170744-gu7mek6qr</odePageId>
+          <odeBlockId>block-1779790282485-951kb956r</odeBlockId>
+          <odeIdeviceId>idevice-1779790282478-soe0p7jbs</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1779790282478-soe0p7jbs" title="" href="{{context_path}}/content/resources/process.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/process.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779790282478-soe0p7jbs","img_0":{"img":"blob:app://localhost/90f682b2-8324-4d4d-a895-785e03969542","thumbnail":"blob:app://localhost/90f682b2-8324-4d4d-a895-785e03969542","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1779190170744-gu7mek6qr</odePageId>
+      <odeBlockId>block-1779791367233-h94kljqfa</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779190170744-gu7mek6qr</odePageId>
+          <odeBlockId>block-1779791367233-h94kljqfa</odeBlockId>
+          <odeIdeviceId>idevice-1779791367230-cnuidncvx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autoría: Elaboración propia mediante Canva.<br />Licencia: Creative Commons CC BY-NC-SA 4.0.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779791367230-cnuidncvx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autoría: Elaboración propia mediante Canva.<br />Licencia: Creative Commons CC BY-NC-SA 4.0.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779783349676-lqoltkgz0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>ACTIVIDADES</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDADES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779783361545-nmiy36exn</odePageId>
+  <odeParentPageId>page-1779783349676-lqoltkgz0</odeParentPageId>
+  <pageName>Actividad 1</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 1</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779783361545-nmiy36exn</odePageId>
+      <odeBlockId>block-1779783402830-5qbhvin4a</odeBlockId>
+      <blockName>¿QUÉ SABEMOS SOBRE LOS ANIMALES?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779783361545-nmiy36exn</odePageId>
+          <odeBlockId>block-1779783402830-5qbhvin4a</odeBlockId>
+          <odeIdeviceId>idevice-1779783402828-xribymdhf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>1 sesión</dd></div><div class="inline"><dt><span title="Agrupamiento">Agrupamiento</span></dt><dd>Gran grupo</dd></div></dl><p><strong>Descripción</strong><br />Comenzaremos la Situación de Aprendizaje realizando una lluvia de ideas sobre los animales. El alumnado compartirá sus conocimientos previos sobre animales, hábitats, alimentación y características principales.</p>
+<p><br /></p>
+<p><strong>Objetivos</strong><br />Activar conocimientos previos.<br />Despertar interés y motivación.<br />Participar de forma oral respetando turnos.</p>
+<p><br /><strong>Desarrollo</strong><br />Observaremos imágenes de diferentes animales en la pizarra digital.<br />El alumnado responderá preguntas:</p>
+<ul>
+<li>¿Qué animales conoces?</li>
+<li>¿Dónde viven?</li>
+<li>¿Qué comen?</li>
+</ul>
+<p><br />Registraremos las respuestas en un mural digital colaborativo.</p>
+<p><strong>Herramientas digitales:</strong></p>
+<ul>
+<li> Canva</li>
+<li>Pizarra digital</li>
+<li>Padlet</li>
+</ul></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779783402828-xribymdhf","textInfoDurationInput":"1 sesión","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"Gran grupo","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>1 sesión</dd></div><div class=\"inline\"><dt><span title=\"Agrupamiento\">Agrupamiento</span></dt><dd>Gran grupo</dd></div></dl><p><strong>Descripción</strong><br />Comenzaremos la Situación de Aprendizaje realizando una lluvia de ideas sobre los animales. El alumnado compartirá sus conocimientos previos sobre animales, hábitats, alimentación y características principales.</p>\n<p><br /></p>\n<p><strong>Objetivos</strong><br />Activar conocimientos previos.<br />Despertar interés y motivación.<br />Participar de forma oral respetando turnos.</p>\n<p><br /><strong>Desarrollo</strong><br />Observaremos imágenes de diferentes animales en la pizarra digital.<br />El alumnado responderá preguntas:</p>\n<ul>\n<li>¿Qué animales conoces?</li>\n<li>¿Dónde viven?</li>\n<li>¿Qué comen?</li>\n</ul>\n<p><br />Registraremos las respuestas en un mural digital colaborativo.</p>\n<p><strong>Herramientas digitales:</strong></p>\n<ul>\n<li> Canva</li>\n<li>Pizarra digital</li>\n<li>Padlet</li>\n</ul></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779783370849-261nda9ad</odePageId>
+  <odeParentPageId>page-1779783349676-lqoltkgz0</odeParentPageId>
+  <pageName>Actividad 2</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 2</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779783370849-261nda9ad</odePageId>
+      <odeBlockId>block-1779783534909-kszg6izu8</odeBlockId>
+      <blockName>CLASIFICAMOS LOS ANIMALES</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779783370849-261nda9ad</odePageId>
+          <odeBlockId>block-1779783534909-kszg6izu8</odeBlockId>
+          <odeIdeviceId>idevice-1779783534906-ya49gdkvr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>1 sesión</dd></div><div class="inline"><dt><span title="Agrupamiento">Agrupamiento</span></dt><dd>Parejas</dd></div></dl><p><strong>Descripción</strong><br />El alumnado aprenderá a clasificar animales según sus características: vertebrados/invertebrados y tipo de hábitat.</p>
+<p><strong>Objetivos</strong><br />Identificar características básicas de los animales.<br />Diferenciar distintos tipos de hábitats.<br />Utilizar herramientas digitales interactivas.</p>
+<p><br /><strong>Desarrollo</strong><br />Explicación breve sobre clasificación animal.<br />Juego interactivo en Wordwall.<br />Actividad por parejas clasificando imágenes.<br /></p>
+<p><br /></p>
+<p><strong>Herramientas digitales</strong><br />Wordwall<br />Educaplay</p>
+<p><br /><strong>Recursos</strong><br />Tarjetas de animales, actividades digitales y vídeos.</p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779783534906-ya49gdkvr","textInfoDurationInput":"1 sesión","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"Parejas","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>1 sesión</dd></div><div class=\"inline\"><dt><span title=\"Agrupamiento\">Agrupamiento</span></dt><dd>Parejas</dd></div></dl><p><strong>Descripción</strong><br />El alumnado aprenderá a clasificar animales según sus características: vertebrados/invertebrados y tipo de hábitat.</p>\n<p><strong>Objetivos</strong><br />Identificar características básicas de los animales.<br />Diferenciar distintos tipos de hábitats.<br />Utilizar herramientas digitales interactivas.</p>\n<p><br /><strong>Desarrollo</strong><br />Explicación breve sobre clasificación animal.<br />Juego interactivo en Wordwall.<br />Actividad por parejas clasificando imágenes.<br /></p>\n<p><br /></p>\n<p><strong>Herramientas digitales</strong><br />Wordwall<br />Educaplay</p>\n<p><br /><strong>Recursos</strong><br />Tarjetas de animales, actividades digitales y vídeos.</p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779783377097-822cd570y</odePageId>
+  <odeParentPageId>page-1779783349676-lqoltkgz0</odeParentPageId>
+  <pageName>Actividad 3</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 3</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779783377097-822cd570y</odePageId>
+      <odeBlockId>block-1779783687171-aq47cz4x2</odeBlockId>
+      <blockName>DESCUBRIMOS LOS HÁBITATS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779783377097-822cd570y</odePageId>
+          <odeBlockId>block-1779783687171-aq47cz4x2</odeBlockId>
+          <odeIdeviceId>idevice-1779783687169-eof94ynn3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>1 sesión</dd></div><div class="inline"><dt><span title="Agrupamiento">Agrupamiento</span></dt><dd>Pequeños grupos</dd></div></dl><p><strong>Descripción</strong><br />Investigaremos los diferentes hábitats: terrestre, acuático y aéreo.</p>
+<p><strong>Objetivos</strong><br />Reconocer distintos ecosistemas.<br />Relacionar animales con su hábitat.<br />Desarrollar habilidades de observación.</p>
+<p><br /><strong>Desarrollo</strong><br />Visualización de vídeos educativos.<br />Lectura de pequeños textos adaptados.<br />Juego de relación animal-hábitat.<br />Elaboración de un pequeño esquema visual.<br /></p>
+<p><strong>Herramientas digitales</strong><br />YouTube<br />Canva</p>
+<p><br /><strong>Recursos</strong><br />Vídeos, imágenes y fichas visuales.</p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779783687169-eof94ynn3","textInfoDurationInput":"1 sesión","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"Pequeños grupos","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>1 sesión</dd></div><div class=\"inline\"><dt><span title=\"Agrupamiento\">Agrupamiento</span></dt><dd>Pequeños grupos</dd></div></dl><p><strong>Descripción</strong><br />Investigaremos los diferentes hábitats: terrestre, acuático y aéreo.</p>\n<p><strong>Objetivos</strong><br />Reconocer distintos ecosistemas.<br />Relacionar animales con su hábitat.<br />Desarrollar habilidades de observación.</p>\n<p><br /><strong>Desarrollo</strong><br />Visualización de vídeos educativos.<br />Lectura de pequeños textos adaptados.<br />Juego de relación animal-hábitat.<br />Elaboración de un pequeño esquema visual.<br /></p>\n<p><strong>Herramientas digitales</strong><br />YouTube<br />Canva</p>\n<p><br /><strong>Recursos</strong><br />Vídeos, imágenes y fichas visuales.</p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779783386207-g06yuy54t</odePageId>
+  <odeParentPageId>page-1779783349676-lqoltkgz0</odeParentPageId>
+  <pageName>Actividad 4</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 4</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779783386207-g06yuy54t</odePageId>
+      <odeBlockId>block-1779783748892-jt5zkx6ss</odeBlockId>
+      <blockName>INVESTIGAMOS UN ANIMAL</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779783386207-g06yuy54t</odePageId>
+          <odeBlockId>block-1779783748892-jt5zkx6ss</odeBlockId>
+          <odeIdeviceId>idevice-1779783748890-rfticyhdc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>2 sesiones</dd></div><div class="inline"><dt><span title="Agrupamiento">Agrupamiento</span></dt><dd>Pequeños grupos cooperativos</dd></div></dl><p><strong>Descripción</strong><br />Cada grupo elegirá un animal y buscará información sobre él.</p>
+<p><strong>Objetivos</strong><br />Buscar y seleccionar información sencilla.<br />Trabajar de forma cooperativa.<br />Aprender a utilizar internet de manera segura.</p>
+<p><br /><strong>Desarrollo</strong><br />Cada grupo investigará:</p>
+<ul>
+<li>alimentación,</li>
+<li>hábitat,</li>
+<li>reproducción,</li>
+<li>características físicas,</li>
+<li>curiosidades.<br /></li>
+</ul>
+<p>El alumnado completará una plantilla guiada.</p>
+<p><br /></p>
+<p><strong>Herramientas digitales</strong><br />Google<br />National Geographic Kids<br />Padlet</p>
+<p><br /><strong>Recursos</strong><br />Ordenadores, tablets y enlaces seleccionados por el docente.</p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779783748890-rfticyhdc","textInfoDurationInput":"2 sesiones","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"Pequeños grupos cooperativos","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>2 sesiones</dd></div><div class=\"inline\"><dt><span title=\"Agrupamiento\">Agrupamiento</span></dt><dd>Pequeños grupos cooperativos</dd></div></dl><p><strong>Descripción</strong><br />Cada grupo elegirá un animal y buscará información sobre él.</p>\n<p><strong>Objetivos</strong><br />Buscar y seleccionar información sencilla.<br />Trabajar de forma cooperativa.<br />Aprender a utilizar internet de manera segura.</p>\n<p><br /><strong>Desarrollo</strong><br />Cada grupo investigará:</p>\n<ul>\n<li>alimentación,</li>\n<li>hábitat,</li>\n<li>reproducción,</li>\n<li>características físicas,</li>\n<li>curiosidades.<br /></li>\n</ul>\n<p>El alumnado completará una plantilla guiada.</p>\n<p><br /></p>\n<p><strong>Herramientas digitales</strong><br />Google<br />National Geographic Kids<br />Padlet</p>\n<p><br /><strong>Recursos</strong><br />Ordenadores, tablets y enlaces seleccionados por el docente.</p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779783394335-ja32tpf0n</odePageId>
+  <odeParentPageId>page-1779783349676-lqoltkgz0</odeParentPageId>
+  <pageName>Actividad 5</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 5</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779783394335-ja32tpf0n</odePageId>
+      <odeBlockId>block-1779783850374-ddwzsl89d</odeBlockId>
+      <blockName>CREAMOS UNA FICHA DIGITAL</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779783394335-ja32tpf0n</odePageId>
+          <odeBlockId>block-1779783850374-ddwzsl89d</odeBlockId>
+          <odeIdeviceId>idevice-1779783850370-c147yocm3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>1 sesión</dd></div><div class="inline"><dt><span title="Agrupamiento">Agrupamiento</span></dt><dd>Individual</dd></div></dl><p><strong>Descripción</strong><br />El alumnado elaborará una ficha digital sobre el animal investigado.</p>
+<p><strong>Objetivos</strong><br />Organizar información.<br />Crear contenidos digitales sencillos.<br />Utilizar imágenes y textos correctamente.</p>
+<p><br /><strong>Desarrollo</strong><br />La ficha deberá incluir:</p>
+<ul>
+<li>nombre del animal,</li>
+<li>imagen,</li>
+<li>hábitat,</li>
+<li>alimentación,</li>
+<li>características,</li>
+<li>curiosidades.<br /></li>
+</ul>
+<p><strong>Herramienta digital</strong><br />Canva.</p>
+<p><strong>Recursos</strong><br />Plantilla digital y banco de imágenes libres.</p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779783850370-c147yocm3","textInfoDurationInput":"1 sesión","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"Individual","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>1 sesión</dd></div><div class=\"inline\"><dt><span title=\"Agrupamiento\">Agrupamiento</span></dt><dd>Individual</dd></div></dl><p><strong>Descripción</strong><br />El alumnado elaborará una ficha digital sobre el animal investigado.</p>\n<p><strong>Objetivos</strong><br />Organizar información.<br />Crear contenidos digitales sencillos.<br />Utilizar imágenes y textos correctamente.</p>\n<p><br /><strong>Desarrollo</strong><br />La ficha deberá incluir:</p>\n<ul>\n<li>nombre del animal,</li>\n<li>imagen,</li>\n<li>hábitat,</li>\n<li>alimentación,</li>\n<li>características,</li>\n<li>curiosidades.<br /></li>\n</ul>\n<p><strong>Herramienta digital</strong><br />Canva.</p>\n<p><strong>Recursos</strong><br />Plantilla digital y banco de imágenes libres.</p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779783946818-8hgz5849k</odePageId>
+  <odeParentPageId>page-1779783349676-lqoltkgz0</odeParentPageId>
+  <pageName>Actividad 6</pageName>
+  <odeNavStructureOrder>13</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 6</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779783946818-8hgz5849k</odePageId>
+      <odeBlockId>block-1779783970969-xegkjhygg</odeBlockId>
+      <blockName>MURAL DIGITAL COLABORATIVO</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779783946818-8hgz5849k</odePageId>
+          <odeBlockId>block-1779783970969-xegkjhygg</odeBlockId>
+          <odeIdeviceId>idevice-1779783970966-sh6bupam3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>2 sesiones</dd></div><div class="inline"><dt><span title="Agrupamiento">Agrupamiento</span></dt><dd>Grupos cooperativos</dd></div></dl><p><strong>Descripción</strong><br />Toda la clase elaborará un mural colaborativo con los animales investigados.</p>
+<p><strong>Objetivos</strong><br />Compartir información.<br />Trabajar de forma cooperativa.<br />Respetar las aportaciones de los compañeros.</p>
+<p><br /><strong>Desarrollo</strong><br />Cada grupo añadirá su animal al mural.<br />Se organizarán los animales por hábitats.<br />Revisaremos el trabajo entre todos.<br /></p>
+<p><strong>Herramientas digitales</strong><br />Canva<br />Padlet</p>
+<p><br /><strong>Recursos</strong><br />Ordenadores y conexión a internet.</p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779783970966-sh6bupam3","textInfoDurationInput":"2 sesiones","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"Grupos cooperativos","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>2 sesiones</dd></div><div class=\"inline\"><dt><span title=\"Agrupamiento\">Agrupamiento</span></dt><dd>Grupos cooperativos</dd></div></dl><p><strong>Descripción</strong><br />Toda la clase elaborará un mural colaborativo con los animales investigados.</p>\n<p><strong>Objetivos</strong><br />Compartir información.<br />Trabajar de forma cooperativa.<br />Respetar las aportaciones de los compañeros.</p>\n<p><br /><strong>Desarrollo</strong><br />Cada grupo añadirá su animal al mural.<br />Se organizarán los animales por hábitats.<br />Revisaremos el trabajo entre todos.<br /></p>\n<p><strong>Herramientas digitales</strong><br />Canva<br />Padlet</p>\n<p><br /><strong>Recursos</strong><br />Ordenadores y conexión a internet.</p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779783956808-oogy9yvrg</odePageId>
+  <odeParentPageId>page-1779783349676-lqoltkgz0</odeParentPageId>
+  <pageName>Actividad 7</pageName>
+  <odeNavStructureOrder>14</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 7</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779783956808-oogy9yvrg</odePageId>
+      <odeBlockId>block-1779784030690-uom1bdexn</odeBlockId>
+      <blockName>EXPOSICIÓN ORAL</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779783956808-oogy9yvrg</odePageId>
+          <odeBlockId>block-1779784030690-uom1bdexn</odeBlockId>
+          <odeIdeviceId>idevice-1779784030688-6dzknme9v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>1 sesión</dd></div><div class="inline"><dt><span title="Agrupamiento">Agrupamiento</span></dt><dd>Gran grupo</dd></div></dl><p><strong>Descripción</strong><br />Cada grupo presentará oralmente su animal al resto de la clase.</p>
+<p><strong>Objetivos</strong><br />Mejorar la expresión oral.<br />Utilizar vocabulario adecuado.<br />Comunicar información de forma clara.</p>
+<p><br /><strong>Desarrollo</strong><br />El alumnado explicará:</p>
+<ul>
+<li>dónde vive el animal,</li>
+<li>qué come,</li>
+<li>características principales,</li>
+<li>curiosidades.<br /><br /></li>
+</ul>
+<p><strong>Herramientas digitales</strong><br />Canva<br />Pizarra digital</p>
+<p><br /><strong>Recursos</strong><br />Presentaciones digitales.</p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779784030688-6dzknme9v","textInfoDurationInput":"1 sesión","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"Gran grupo","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>1 sesión</dd></div><div class=\"inline\"><dt><span title=\"Agrupamiento\">Agrupamiento</span></dt><dd>Gran grupo</dd></div></dl><p><strong>Descripción</strong><br />Cada grupo presentará oralmente su animal al resto de la clase.</p>\n<p><strong>Objetivos</strong><br />Mejorar la expresión oral.<br />Utilizar vocabulario adecuado.<br />Comunicar información de forma clara.</p>\n<p><br /><strong>Desarrollo</strong><br />El alumnado explicará:</p>\n<ul>\n<li>dónde vive el animal,</li>\n<li>qué come,</li>\n<li>características principales,</li>\n<li>curiosidades.<br /><br /></li>\n</ul>\n<p><strong>Herramientas digitales</strong><br />Canva<br />Pizarra digital</p>\n<p><br /><strong>Recursos</strong><br />Presentaciones digitales.</p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779783964679-30tm60380</odePageId>
+  <odeParentPageId>page-1779783349676-lqoltkgz0</odeParentPageId>
+  <pageName>Actividad 8</pageName>
+  <odeNavStructureOrder>15</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 8</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779783964679-30tm60380</odePageId>
+      <odeBlockId>block-1779784103777-yxnkze5tj</odeBlockId>
+      <blockName>KAHOOT FINAL Y REFLEXIÓN</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779783964679-30tm60380</odePageId>
+          <odeBlockId>block-1779784103777-yxnkze5tj</odeBlockId>
+          <odeIdeviceId>idevice-1779784103774-hudd9x47p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>1 sesión</dd></div><div class="inline"><dt><span title="Agrupamiento">Agrupamiento</span></dt><dd>Gran grupo</dd></div></dl><p><strong>Descripción</strong><br />Finalizaremos el proyecto con un juego interactivo y una reflexión grupal.</p>
+<p><strong>Objetivos</strong><br />Repasar contenidos.<br />Detectar dificultades.<br />Valorar el aprendizaje realizado.</p>
+<p><br /><strong>Desarrollo</strong><br />Kahoot sobre animales y hábitats.<br />Conversación final:¿Qué hemos aprendido?<br />¿Qué actividad nos gustó más?<br />¿Cómo podemos cuidar a los animales?<br /></p>
+<p><strong>Herramientas digitales</strong><br />Kahoot<br />Padlet<br /></p>
+<p><strong>Recursos</strong><br />Tablets, ordenadores y conexión a internet.</p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779784103774-hudd9x47p","textInfoDurationInput":"1 sesión","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"Gran grupo","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>1 sesión</dd></div><div class=\"inline\"><dt><span title=\"Agrupamiento\">Agrupamiento</span></dt><dd>Gran grupo</dd></div></dl><p><strong>Descripción</strong><br />Finalizaremos el proyecto con un juego interactivo y una reflexión grupal.</p>\n<p><strong>Objetivos</strong><br />Repasar contenidos.<br />Detectar dificultades.<br />Valorar el aprendizaje realizado.</p>\n<p><br /><strong>Desarrollo</strong><br />Kahoot sobre animales y hábitats.<br />Conversación final:¿Qué hemos aprendido?<br />¿Qué actividad nos gustó más?<br />¿Cómo podemos cuidar a los animales?<br /></p>\n<p><strong>Herramientas digitales</strong><br />Kahoot<br />Padlet<br /></p>\n<p><strong>Recursos</strong><br />Tablets, ordenadores y conexión a internet.</p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779784680397-ar0fzwpdt</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>16</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779784680397-ar0fzwpdt</odePageId>
+      <odeBlockId>block-1779784684084-caa02ruor</odeBlockId>
+      <blockName>GUÍA DIDÁCTICA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779784680397-ar0fzwpdt</odePageId>
+          <odeBlockId>block-1779784684084-caa02ruor</odeBlockId>
+          <odeIdeviceId>idevice-1779784684083-z68wiz84i</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/1jTJrT9hodZiAfJ8bfsQ9WviBqRHEFaKEytQbJ9oBnh4/edit?usp=sharing" title="">ASOCIACIÓN DE TAREAS A CRITERIOS DE EVALUACIÓN</a></p>
+<table border="1" style="width: 100.03%; height: 577.062px; border-color: #000000; border-style: solid;">
+<tbody>
+<tr style="height: 30.2604px;">
+<td style="width: 20.3961%; height: 30.2604px; border-color: #000000; border-style: solid; text-align: center;"><strong>TAREA</strong></td>
+<td style="width: 28.5909%; text-align: center; height: 30.2604px; border-color: #000000; border-style: solid;"><strong>Crit. Ev.</strong></td>
+<td style="width: 20.5782%; text-align: center; height: 30.2604px; border-color: #000000; border-style: solid;"><strong>Agrupamiento</strong></td>
+<td style="width: 12.2012%; text-align: center; height: 30.2604px; border-color: #000000; border-style: solid;"><strong>Tiempo</strong></td>
+<td style="width: 18.3929%; text-align: center; height: 30.2604px; border-color: #000000; border-style: solid;"><strong>Herramienta</strong></td>
+</tr>
+<tr style="height: 287.083px;">
+<td style="width: 20.3961%; height: 287.083px; border-color: #000000; border-style: solid;"> Lluvia de ideas inicial sobre los animales y sus hábitats<br /></td>
+<td rowspan="2" style="width: 28.5909%; height: 334.979px; border-color: #000000; border-style: solid;">
+<p>CMN.3.2.1.Demostrar curiosidad por el medio natural, social y cultural que tiene lugar a su alrededor, formulando preguntas, realizando predicciones y comenzando a establecer de forma guiada el razonamiento de estas.</p>
+<p><br /></p>
+</td>
+<td style="width: 20.5782%; height: 287.083px; border-color: #000000; border-style: solid;">Gran grupo</td>
+<td style="width: 12.2012%; height: 287.083px; border-color: #000000; border-style: solid;">1 sesión</td>
+<td style="width: 18.3929%; height: 287.083px; border-color: #000000; border-style: solid;">Pizarra digital / Canva</td>
+</tr>
+<tr style="height: 47.8958px;">
+<td style="width: 20.3961%; height: 47.8958px; border-color: #000000; border-style: solid;"> Visualización de vídeos educativos sobre animales vertebrados e invertebrados <br /></td>
+<td style="width: 20.5782%; height: 47.8958px; border-color: #000000; border-style: solid;">Gran grupo</td>
+<td style="width: 12.2012%; height: 47.8958px; border-color: #000000; border-style: solid;">1 sesión</td>
+<td style="width: 18.3929%; height: 47.8958px; border-color: #000000; border-style: solid;">Youtube / Padlet</td>
+</tr>
+<tr style="height: 30.2604px;">
+<td style="width: 20.3961%; height: 30.2604px; border-color: #000000; border-style: solid;"> Clasificación de animales según sus características <br /></td>
+<td style="width: 28.5909%; height: 30.2604px; border-color: #000000; border-style: solid;">
+<p>CMN.3.5.1.Reconocer las características, la organización y las propiedades de los elementos del medio natural, social y cultural, a través de metodologías de indagación, utilizando las herramientas y procesos adecuados, comprendiendo y valorando su riqueza y diversidad.</p>
+<p>CMN.3.5.2.Identificar conexiones sencillas entre diferentes elementos del medio natural, social y cultural, iniciándose en la compresión de las relaciones que se establecen y de los cambios y adaptaciones protagonizadas por los seres humanos a través del tiempo para sus necesidades y las distintas organizaciones sociales que han ido desarrollándose.</p>
+<p><br /></p>
+</td>
+<td style="width: 20.5782%; height: 30.2604px; border-color: #000000; border-style: solid;">Parejas</td>
+<td style="width: 12.2012%; height: 30.2604px; border-color: #000000; border-style: solid;">1 sesión</td>
+<td style="width: 18.3929%; height: 30.2604px; border-color: #000000; border-style: solid;">Wordwall</td>
+</tr>
+<tr style="height: 30.2604px;">
+<td style="width: 20.3961%; height: 30.2604px; border-color: #000000; border-style: solid;"> Investigación guiada sobre un animal y su hábitat <br /></td>
+<td style="height: 30.2604px; width: 28.5909%; border-color: #000000; border-style: solid;" rowspan="2">CMN.3.2.2.Buscar e iniciarse en el uso de estrategias de selección de información, de diferentes fuentes seguras y fiables, comenzando a adquirir léxico científico básico, utilizándolo en investigaciones relacionadas con el medio natural, social y cultural.</td>
+<td style="width: 20.5782%; height: 30.2604px; border-color: #000000; border-style: solid;">Pequeño grupo</td>
+<td style="width: 12.2012%; height: 30.2604px; border-color: #000000; border-style: solid;">2 sesiones</td>
+<td style="width: 18.3929%; height: 30.2604px; border-color: #000000; border-style: solid;">Google / Padlet</td>
+</tr>
+<tr style="height: 30.2604px;">
+<td style="width: 20.3961%; height: 30.2604px; border-color: #000000; border-style: solid;"> Lectura comprensiva de textos sobre ecosistemas <br /></td>
+<td style="width: 20.5782%; height: 30.2604px; border-color: #000000; border-style: solid;">Individual</td>
+<td style="width: 12.2012%; height: 30.2604px; border-color: #000000; border-style: solid;">1 sesión</td>
+<td style="width: 18.3929%; height: 30.2604px; border-color: #000000; border-style: solid;">Liveworksheet</td>
+</tr>
+<tr style="height: 30.2604px;">
+<td style="width: 20.3961%; height: 30.2604px; border-color: #000000; border-style: solid;"> Elaboración de fichas descriptivas de animales <br /></td>
+<td style="width: 28.5909%; height: 30.2604px; border-color: #000000; border-style: solid;">
+<p>CMN.3.5.1.Reconocer las características, la organización y las propiedades de los elementos del medio natural, social y cultural, a través de metodologías de indagación, utilizando las herramientas y procesos adecuados, comprendiendo y valorando su riqueza y diversidad.</p>
+<p><br /></p>
+</td>
+<td style="width: 20.5782%; height: 30.2604px; border-color: #000000; border-style: solid;">Individual</td>
+<td style="width: 12.2012%; height: 30.2604px; border-color: #000000; border-style: solid;">1 sesión</td>
+<td style="width: 18.3929%; height: 30.2604px; border-color: #000000; border-style: solid;">Canva</td>
+</tr>
+<tr style="height: 30.2604px;">
+<td style="width: 20.3961%; height: 30.2604px; border-color: #000000; border-style: solid;"> Juego interactivo sobre alimentación de los animales <br /></td>
+<td style="width: 28.5909%; height: 30.2604px; border-color: #000000; border-style: solid;">CMN.3.1.1.Utilizar dispositivos y recursos digitales, de acuerdo con las necesidades del contexto educativo de forma segura, iniciándose en la búsqueda de información, a través del uso de estrategias básicas de comunicación, trabajando de forma individual y en equipo y creando con ayuda contenidos digitales sencillos.</td>
+<td style="width: 20.5782%; height: 30.2604px; border-color: #000000; border-style: solid;">Parejas</td>
+<td style="width: 12.2012%; height: 30.2604px; border-color: #000000; border-style: solid;">1 sesión</td>
+<td style="width: 18.3929%; height: 30.2604px; border-color: #000000; border-style: solid;">EducaPlay</td>
+</tr>
+<tr style="height: 30.2604px;">
+<td style="width: 20.3961%; height: 30.2604px; border-color: #000000; border-style: solid;"> Creación de mural colaborativo sobre hábitats <br /></td>
+<td style="width: 28.5909%; height: 30.2604px; border-color: #000000; border-style: solid;">
+<p>CMN.3.6.1.Identificar problemas ecosociales, proponer posibles soluciones y poner en práctica estilos de vida sostenible, reconociendo comportamientos respetuosos de cuidado y protección del entorno y uso sostenible de los recursos naturales.</p>
+<p>CMN.3.2.2.Buscar e iniciarse en el uso de estrategias de selección de información, de diferentes fuentes seguras y fiables, comenzando a adquirir léxico científico básico, utilizándolo en investigaciones relacionadas con el medio natural, social y cultural.</p>
+<p>CMN.3.5.1.Reconocer las características, la organización y las propiedades de los elementos del medio natural, social y cultural, a través de metodologías de indagación, utilizando las herramientas y procesos adecuados, comprendiendo y valorando su riqueza y diversidad.</p>
+<p><br /></p>
+</td>
+<td style="width: 20.5782%; height: 30.2604px; border-color: #000000; border-style: solid;">Pequeño grupo</td>
+<td style="width: 12.2012%; height: 30.2604px; border-color: #000000; border-style: solid;">2 sesiones</td>
+<td style="width: 18.3929%; height: 30.2604px; border-color: #000000; border-style: solid;">Canva</td>
+</tr>
+<tr style="height: 30.2604px;">
+<td style="width: 20.3961%; height: 30.2604px; border-color: #000000; border-style: solid;"> Exposición oral del animal investigado <br /></td>
+<td style="width: 28.5909%; height: 30.2604px; border-color: #000000; border-style: solid;">
+<p>CMN.3.1.1.Utilizar dispositivos y recursos digitales, de acuerdo con las necesidades del contexto educativo de forma segura, iniciándose en la búsqueda de información, a través del uso de estrategias básicas de comunicación, trabajando de forma individual y en equipo y creando con ayuda contenidos digitales sencillos.</p>
+<p>CMN.3.5.1.Reconocer las características, la organización y las propiedades de los elementos del medio natural, social y cultural, a través de metodologías de indagación, utilizando las herramientas y procesos adecuados, comprendiendo y valorando su riqueza y diversidad.</p>
+<p>CMN.3.5.2.Identificar conexiones sencillas entre diferentes elementos del medio natural, social y cultural, iniciándose en la compresión de las relaciones que se establecen y de los cambios y adaptaciones protagonizadas por los seres humanos a través del tiempo para sus necesidades y las distintas organizaciones sociales que han ido desarrollándose.</p>
+<p><br /></p>
+</td>
+<td style="width: 20.5782%; height: 30.2604px; border-color: #000000; border-style: solid;">Individual</td>
+<td style="width: 12.2012%; height: 30.2604px; border-color: #000000; border-style: solid;">1 sesión</td>
+<td style="width: 18.3929%; height: 30.2604px; border-color: #000000; border-style: solid;">Canva</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779784684083-z68wiz84i","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/1jTJrT9hodZiAfJ8bfsQ9WviBqRHEFaKEytQbJ9oBnh4/edit?usp=sharing\" title=\"\">ASOCIACIÓN DE TAREAS A CRITERIOS DE EVALUACIÓN</a></p>\n<table border=\"1\" style=\"width: 100.03%; height: 577.062px; border-color: #000000; border-style: solid;\">\n<tbody>\n<tr style=\"height: 30.2604px;\">\n<td style=\"width: 20.3961%; height: 30.2604px; border-color: #000000; border-style: solid; text-align: center;\"><strong>TAREA</strong></td>\n<td style=\"width: 28.5909%; text-align: center; height: 30.2604px; border-color: #000000; border-style: solid;\"><strong>Crit. Ev.</strong></td>\n<td style=\"width: 20.5782%; text-align: center; height: 30.2604px; border-color: #000000; border-style: solid;\"><strong>Agrupamiento</strong></td>\n<td style=\"width: 12.2012%; text-align: center; height: 30.2604px; border-color: #000000; border-style: solid;\"><strong>Tiempo</strong></td>\n<td style=\"width: 18.3929%; text-align: center; height: 30.2604px; border-color: #000000; border-style: solid;\"><strong>Herramienta</strong></td>\n</tr>\n<tr style=\"height: 287.083px;\">\n<td style=\"width: 20.3961%; height: 287.083px; border-color: #000000; border-style: solid;\"> Lluvia de ideas inicial sobre los animales y sus hábitats<br /></td>\n<td rowspan=\"2\" style=\"width: 28.5909%; height: 334.979px; border-color: #000000; border-style: solid;\">\n<p>CMN.3.2.1.Demostrar curiosidad por el medio natural, social y cultural que tiene lugar a su alrededor, formulando preguntas, realizando predicciones y comenzando a establecer de forma guiada el razonamiento de estas.</p>\n<p><br /></p>\n</td>\n<td style=\"width: 20.5782%; height: 287.083px; border-color: #000000; border-style: solid;\">Gran grupo</td>\n<td style=\"width: 12.2012%; height: 287.083px; border-color: #000000; border-style: solid;\">1 sesión</td>\n<td style=\"width: 18.3929%; height: 287.083px; border-color: #000000; border-style: solid;\">Pizarra digital / Canva</td>\n</tr>\n<tr style=\"height: 47.8958px;\">\n<td style=\"width: 20.3961%; height: 47.8958px; border-color: #000000; border-style: solid;\"> Visualización de vídeos educativos sobre animales vertebrados e invertebrados <br /></td>\n<td style=\"width: 20.5782%; height: 47.8958px; border-color: #000000; border-style: solid;\">Gran grupo</td>\n<td style=\"width: 12.2012%; height: 47.8958px; border-color: #000000; border-style: solid;\">1 sesión</td>\n<td style=\"width: 18.3929%; height: 47.8958px; border-color: #000000; border-style: solid;\">Youtube / Padlet</td>\n</tr>\n<tr style=\"height: 30.2604px;\">\n<td style=\"width: 20.3961%; height: 30.2604px; border-color: #000000; border-style: solid;\"> Clasificación de animales según sus características <br /></td>\n<td style=\"width: 28.5909%; height: 30.2604px; border-color: #000000; border-style: solid;\">\n<p>CMN.3.5.1.Reconocer las características, la organización y las propiedades de los elementos del medio natural, social y cultural, a través de metodologías de indagación, utilizando las herramientas y procesos adecuados, comprendiendo y valorando su riqueza y diversidad.</p>\n<p>CMN.3.5.2.Identificar conexiones sencillas entre diferentes elementos del medio natural, social y cultural, iniciándose en la compresión de las relaciones que se establecen y de los cambios y adaptaciones protagonizadas por los seres humanos a través del tiempo para sus necesidades y las distintas organizaciones sociales que han ido desarrollándose.</p>\n<p><br /></p>\n</td>\n<td style=\"width: 20.5782%; height: 30.2604px; border-color: #000000; border-style: solid;\">Parejas</td>\n<td style=\"width: 12.2012%; height: 30.2604px; border-color: #000000; border-style: solid;\">1 sesión</td>\n<td style=\"width: 18.3929%; height: 30.2604px; border-color: #000000; border-style: solid;\">Wordwall</td>\n</tr>\n<tr style=\"height: 30.2604px;\">\n<td style=\"width: 20.3961%; height: 30.2604px; border-color: #000000; border-style: solid;\"> Investigación guiada sobre un animal y su hábitat <br /></td>\n<td style=\"height: 30.2604px; width: 28.5909%; border-color: #000000; border-style: solid;\" rowspan=\"2\">CMN.3.2.2.Buscar e iniciarse en el uso de estrategias de selección de información, de diferentes fuentes seguras y fiables, comenzando a adquirir léxico científico básico, utilizándolo en investigaciones relacionadas con el medio natural, social y cultural.</td>\n<td style=\"width: 20.5782%; height: 30.2604px; border-color: #000000; border-style: solid;\">Pequeño grupo</td>\n<td style=\"width: 12.2012%; height: 30.2604px; border-color: #000000; border-style: solid;\">2 sesiones</td>\n<td style=\"width: 18.3929%; height: 30.2604px; border-color: #000000; border-style: solid;\">Google / Padlet</td>\n</tr>\n<tr style=\"height: 30.2604px;\">\n<td style=\"width: 20.3961%; height: 30.2604px; border-color: #000000; border-style: solid;\"> Lectura comprensiva de textos sobre ecosistemas <br /></td>\n<td style=\"width: 20.5782%; height: 30.2604px; border-color: #000000; border-style: solid;\">Individual</td>\n<td style=\"width: 12.2012%; height: 30.2604px; border-color: #000000; border-style: solid;\">1 sesión</td>\n<td style=\"width: 18.3929%; height: 30.2604px; border-color: #000000; border-style: solid;\">Liveworksheet</td>\n</tr>\n<tr style=\"height: 30.2604px;\">\n<td style=\"width: 20.3961%; height: 30.2604px; border-color: #000000; border-style: solid;\"> Elaboración de fichas descriptivas de animales <br /></td>\n<td style=\"width: 28.5909%; height: 30.2604px; border-color: #000000; border-style: solid;\">\n<p>CMN.3.5.1.Reconocer las características, la organización y las propiedades de los elementos del medio natural, social y cultural, a través de metodologías de indagación, utilizando las herramientas y procesos adecuados, comprendiendo y valorando su riqueza y diversidad.</p>\n<p><br /></p>\n</td>\n<td style=\"width: 20.5782%; height: 30.2604px; border-color: #000000; border-style: solid;\">Individual</td>\n<td style=\"width: 12.2012%; height: 30.2604px; border-color: #000000; border-style: solid;\">1 sesión</td>\n<td style=\"width: 18.3929%; height: 30.2604px; border-color: #000000; border-style: solid;\">Canva</td>\n</tr>\n<tr style=\"height: 30.2604px;\">\n<td style=\"width: 20.3961%; height: 30.2604px; border-color: #000000; border-style: solid;\"> Juego interactivo sobre alimentación de los animales <br /></td>\n<td style=\"width: 28.5909%; height: 30.2604px; border-color: #000000; border-style: solid;\">CMN.3.1.1.Utilizar dispositivos y recursos digitales, de acuerdo con las necesidades del contexto educativo de forma segura, iniciándose en la búsqueda de información, a través del uso de estrategias básicas de comunicación, trabajando de forma individual y en equipo y creando con ayuda contenidos digitales sencillos.</td>\n<td style=\"width: 20.5782%; height: 30.2604px; border-color: #000000; border-style: solid;\">Parejas</td>\n<td style=\"width: 12.2012%; height: 30.2604px; border-color: #000000; border-style: solid;\">1 sesión</td>\n<td style=\"width: 18.3929%; height: 30.2604px; border-color: #000000; border-style: solid;\">EducaPlay</td>\n</tr>\n<tr style=\"height: 30.2604px;\">\n<td style=\"width: 20.3961%; height: 30.2604px; border-color: #000000; border-style: solid;\"> Creación de mural colaborativo sobre hábitats <br /></td>\n<td style=\"width: 28.5909%; height: 30.2604px; border-color: #000000; border-style: solid;\">\n<p>CMN.3.6.1.Identificar problemas ecosociales, proponer posibles soluciones y poner en práctica estilos de vida sostenible, reconociendo comportamientos respetuosos de cuidado y protección del entorno y uso sostenible de los recursos naturales.</p>\n<p>CMN.3.2.2.Buscar e iniciarse en el uso de estrategias de selección de información, de diferentes fuentes seguras y fiables, comenzando a adquirir léxico científico básico, utilizándolo en investigaciones relacionadas con el medio natural, social y cultural.</p>\n<p>CMN.3.5.1.Reconocer las características, la organización y las propiedades de los elementos del medio natural, social y cultural, a través de metodologías de indagación, utilizando las herramientas y procesos adecuados, comprendiendo y valorando su riqueza y diversidad.</p>\n<p><br /></p>\n</td>\n<td style=\"width: 20.5782%; height: 30.2604px; border-color: #000000; border-style: solid;\">Pequeño grupo</td>\n<td style=\"width: 12.2012%; height: 30.2604px; border-color: #000000; border-style: solid;\">2 sesiones</td>\n<td style=\"width: 18.3929%; height: 30.2604px; border-color: #000000; border-style: solid;\">Canva</td>\n</tr>\n<tr style=\"height: 30.2604px;\">\n<td style=\"width: 20.3961%; height: 30.2604px; border-color: #000000; border-style: solid;\"> Exposición oral del animal investigado <br /></td>\n<td style=\"width: 28.5909%; height: 30.2604px; border-color: #000000; border-style: solid;\">\n<p>CMN.3.1.1.Utilizar dispositivos y recursos digitales, de acuerdo con las necesidades del contexto educativo de forma segura, iniciándose en la búsqueda de información, a través del uso de estrategias básicas de comunicación, trabajando de forma individual y en equipo y creando con ayuda contenidos digitales sencillos.</p>\n<p>CMN.3.5.1.Reconocer las características, la organización y las propiedades de los elementos del medio natural, social y cultural, a través de metodologías de indagación, utilizando las herramientas y procesos adecuados, comprendiendo y valorando su riqueza y diversidad.</p>\n<p>CMN.3.5.2.Identificar conexiones sencillas entre diferentes elementos del medio natural, social y cultural, iniciándose en la compresión de las relaciones que se establecen y de los cambios y adaptaciones protagonizadas por los seres humanos a través del tiempo para sus necesidades y las distintas organizaciones sociales que han ido desarrollándose.</p>\n<p><br /></p>\n</td>\n<td style=\"width: 20.5782%; height: 30.2604px; border-color: #000000; border-style: solid;\">Individual</td>\n<td style=\"width: 12.2012%; height: 30.2604px; border-color: #000000; border-style: solid;\">1 sesión</td>\n<td style=\"width: 18.3929%; height: 30.2604px; border-color: #000000; border-style: solid;\">Canva</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779785243087-900bj5c43</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>EVALUACIÓN</pageName>
+  <odeNavStructureOrder>17</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EVALUACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779785243087-900bj5c43</odePageId>
+      <odeBlockId>block-1779785245897-m7tm2yauj</odeBlockId>
+      <blockName>EVALUACIÓN</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779785243087-900bj5c43</odePageId>
+          <odeBlockId>block-1779785245897-m7tm2yauj</odeBlockId>
+          <odeIdeviceId>idevice-1779785245895-jjmahzfv5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/1_fae9oTDiTORUBhAftYHuJ3yI0n5i56I13xdYavMNeI/edit?usp=sharing" target="_blank" rel="noopener" title="">https://docs.google.com/document/d/1_fae9oTDiTORUBhAftYHuJ3yI0n5i56I13xdYavMNeI/edit?usp=sharing</a></p>
+<p>En esta Situación de Aprendizaje utilizaré diferentes técnicas e instrumentos de evaluación para recoger información variada sobre el aprendizaje del alumnado en las áreas de Conocimiento del Medio y Lengua Castellana. La finalidad no será únicamente calificar, sino también ofrecer retroalimentación, detectar dificultades y mejorar el proceso de enseñanza-aprendizaje.</p>
+<p><br /></p>
+<h1><strong>1. RÚBRICA DE EVALUACIÓN DEL PRODUCTO FINAL</strong></h1>
+<p><strong>¿Cuándo la utilizaré?</strong><br />La utilizaré durante la elaboración y exposición de la presentación digital sobre animales y hábitats realizada con Canva.<br /><strong>¿Qué evaluaré?</strong><br />● Comprensión de las características de los animales.<br />● Identificación correcta del hábitat y alimentación.<br />● Organización de la información.<br />● Expresión oral.<br />● Uso adecuado de herramientas digitales.<br />● Trabajo cooperativo.</p>
+<p><strong>Instrumento</strong></p>
+<table border="1" style="width: 100.106%;">
+<tbody>
+<tr>
+<td style="width: 50.8541%;"><strong>Aspectos a evaluar</strong></td>
+<td style="width: 16.2182%;"><strong>Conseguido</strong></td>
+<td style="width: 17.1103%;"><strong>En proceso</strong></td>
+<td style="width: 15.7414%;"><strong>Necesita ayuda</strong></td>
+</tr>
+<tr>
+<td style="width: 50.8541%;">Identifica correctamente el animal y su hábitat</td>
+<td style="width: 16.2182%;"><br /></td>
+<td style="width: 17.1103%;"><br /></td>
+<td style="width: 15.7414%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 50.8541%;">Explica características básicas del animal</td>
+<td style="width: 16.2182%;"><br /></td>
+<td style="width: 17.1103%;"><br /></td>
+<td style="width: 15.7414%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 50.8541%;">Organiza la información de forma clara</td>
+<td style="width: 16.2182%;"><br /></td>
+<td style="width: 17.1103%;"><br /></td>
+<td style="width: 15.7414%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 50.8541%;">Utiliza imágenes y recursos digitales adecuados</td>
+<td style="width: 16.2182%;"><br /></td>
+<td style="width: 17.1103%;"><br /></td>
+<td style="width: 15.7414%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 50.8541%;">Participa activamente en el trabajo grupal</td>
+<td style="width: 16.2182%;"><br /></td>
+<td style="width: 17.1103%;"><br /></td>
+<td style="width: 15.7414%;"><br /></td>
+</tr>
+<tr>
+<td style="width: 50.8541%;">Realiza la exposición oral con claridad</td>
+<td style="width: 16.2182%;"><br /></td>
+<td style="width: 17.1103%;"><br /></td>
+<td style="width: 15.7414%;"></td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p><strong>¿Cómo obtendré los datos?</strong><br />Los datos se recogerán mediante observación directa durante el trabajo en grupo y durante la exposición oral final. Además, conservaré las producciones digitales elaboradas por el alumnado para revisarlas posteriormente.</p>
+<p><strong>¿Cómo analizaré los resultados?</strong><br />La rúbrica me permitirá identificar:<br />● Qué contenidos han comprendido mejor.<br />● Qué dificultades presentan en expresión oral o competencia digital.<br />● Cómo trabajan en grupo.<br />Los resultados servirán para adaptar futuras actividades y reforzar aquellos contenidos o habilidades que necesiten mayor apoyo.<br /></p>
+<p><strong>Posibles variables y atención a la diversidad</strong><br />● Adaptaré la exposición oral para alumnado con dificultades comunicativas.</p>
+<p>● Permitiré apoyos visuales y lectura guiada.</p>
+<p>● Valoraré especialmente el esfuerzo y la participación según las características individuales del alumnado.</p>
+<p><br /></p>
+<h1><strong>2. DIANA DE AUTOEVALUACIÓN</strong></h1>
+<p><strong>¿Cuándo la utilizaré?</strong><br />Al finalizar la Situación de Aprendizaje.</p>
+<p><strong>¿Qué evaluaré?</strong><br />● Participación.<br />● Trabajo en equipo.<br />● Uso responsable de herramientas digitales.<br />● Comprensión de los contenidos.<br />● Motivación e implicación personal.</p>
+<p><strong>Instrumento</strong><br /><strong>DIANA DE AUTOEVALUACIÓN</strong><br />Valoro del 1 al 4:<br />● He aprendido cosas nuevas sobre los animales.<br />● Sé diferenciar distintos hábitats.<br />● He trabajado bien con mi grupo.<br />● He utilizado correctamente Canva y otras herramientas digitales.<br />● He participado activamente en las actividades.<br />● He respetado a mis compañeros y compañeras.<br />(1 = Necesito mejorar / 4 = Lo hago muy bien)</p>
+<p><strong>¿Cómo obtendré los datos?</strong><br />El alumnado completará la diana de forma individual y posteriormente realizaremos una pequeña reflexión grupal.</p>
+<p><strong>¿Cómo analizaré los resultados?</strong><br />La autoevaluación me permitirá conocer:<br />● Cómo percibe el alumnado su propio aprendizaje.<br />● Qué actividades les han resultado más motivadoras.<br />● Qué dificultades consideran que han tenido.<br />Además, podré comparar esta información con la observación docente y las producciones realizadas, realizando así una triangulación de datos.</p>
+<p><strong>Posibles variables y atención a la diversidad</strong><br />● Explicaré previamente cómo completar la diana.<br />● Utilizaré ejemplos visuales y lenguaje sencillo.<br />● El alumnado con dificultades lectoras podrá realizarla oralmente.</p>
+<p><br /></p>
+<p><br /></p>
+<h1><strong>3. CUESTIONARIO DIGITAL FINAL</strong></h1>
+<p><strong>¿Cuándo la utilizaré?</strong><br />En la última sesión como actividad de repaso y evaluación final.</p>
+<p><br /><strong>¿Qué evaluaré?</strong><br />● Clasificación de animales.<br />● Hábitats.<br />● Alimentación.<br />● Comprensión de conceptos básicos trabajados durante la SdA.</p>
+<p><strong>Herramienta digital</strong><br />Kahoot.</p>
+<p><strong>¿Cómo obtendré los datos?</strong><br />La plataforma generará automáticamente resultados individuales y grupales.</p>
+<p><strong>¿Cómo analizaré los resultados?</strong><br />Los datos permitirán comprobar:<br />● Qué contenidos están adquiridos.<br />● Qué errores se repiten con mayor frecuencia.<br />● Qué alumnado necesita refuerzo.<br />También me ayudarán a valorar si las actividades propuestas han sido adecuadas o si debo modifi car aspectos metodológicos en futuras situaciones de aprendizaje.</p>
+<p><br /><strong>Posibles variables y atención a la diversidad</strong><br />● Lectura conjunta de preguntas si fuese necesario.<br />● Tiempo fl exible para responder.<br />● Posibilidad de realizar el cuestionario en parejas cooperativas.<br />● Adaptación del número de preguntas según necesidades específi cas.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779785245895-jjmahzfv5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/1_fae9oTDiTORUBhAftYHuJ3yI0n5i56I13xdYavMNeI/edit?usp=sharing\" target=\"_blank\" rel=\"noopener\" title=\"\">https://docs.google.com/document/d/1_fae9oTDiTORUBhAftYHuJ3yI0n5i56I13xdYavMNeI/edit?usp=sharing</a></p>\n<p>En esta Situación de Aprendizaje utilizaré diferentes técnicas e instrumentos de evaluación para recoger información variada sobre el aprendizaje del alumnado en las áreas de Conocimiento del Medio y Lengua Castellana. La finalidad no será únicamente calificar, sino también ofrecer retroalimentación, detectar dificultades y mejorar el proceso de enseñanza-aprendizaje.</p>\n<p><br /></p>\n<h1><strong>1. RÚBRICA DE EVALUACIÓN DEL PRODUCTO FINAL</strong></h1>\n<p><strong>¿Cuándo la utilizaré?</strong><br />La utilizaré durante la elaboración y exposición de la presentación digital sobre animales y hábitats realizada con Canva.<br /><strong>¿Qué evaluaré?</strong><br />● Comprensión de las características de los animales.<br />● Identificación correcta del hábitat y alimentación.<br />● Organización de la información.<br />● Expresión oral.<br />● Uso adecuado de herramientas digitales.<br />● Trabajo cooperativo.</p>\n<p><strong>Instrumento</strong></p>\n<table border=\"1\" style=\"width: 100.106%;\">\n<tbody>\n<tr>\n<td style=\"width: 50.8541%;\"><strong>Aspectos a evaluar</strong></td>\n<td style=\"width: 16.2182%;\"><strong>Conseguido</strong></td>\n<td style=\"width: 17.1103%;\"><strong>En proceso</strong></td>\n<td style=\"width: 15.7414%;\"><strong>Necesita ayuda</strong></td>\n</tr>\n<tr>\n<td style=\"width: 50.8541%;\">Identifica correctamente el animal y su hábitat</td>\n<td style=\"width: 16.2182%;\"><br /></td>\n<td style=\"width: 17.1103%;\"><br /></td>\n<td style=\"width: 15.7414%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 50.8541%;\">Explica características básicas del animal</td>\n<td style=\"width: 16.2182%;\"><br /></td>\n<td style=\"width: 17.1103%;\"><br /></td>\n<td style=\"width: 15.7414%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 50.8541%;\">Organiza la información de forma clara</td>\n<td style=\"width: 16.2182%;\"><br /></td>\n<td style=\"width: 17.1103%;\"><br /></td>\n<td style=\"width: 15.7414%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 50.8541%;\">Utiliza imágenes y recursos digitales adecuados</td>\n<td style=\"width: 16.2182%;\"><br /></td>\n<td style=\"width: 17.1103%;\"><br /></td>\n<td style=\"width: 15.7414%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 50.8541%;\">Participa activamente en el trabajo grupal</td>\n<td style=\"width: 16.2182%;\"><br /></td>\n<td style=\"width: 17.1103%;\"><br /></td>\n<td style=\"width: 15.7414%;\"><br /></td>\n</tr>\n<tr>\n<td style=\"width: 50.8541%;\">Realiza la exposición oral con claridad</td>\n<td style=\"width: 16.2182%;\"><br /></td>\n<td style=\"width: 17.1103%;\"><br /></td>\n<td style=\"width: 15.7414%;\"></td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p><strong>¿Cómo obtendré los datos?</strong><br />Los datos se recogerán mediante observación directa durante el trabajo en grupo y durante la exposición oral final. Además, conservaré las producciones digitales elaboradas por el alumnado para revisarlas posteriormente.</p>\n<p><strong>¿Cómo analizaré los resultados?</strong><br />La rúbrica me permitirá identificar:<br />● Qué contenidos han comprendido mejor.<br />● Qué dificultades presentan en expresión oral o competencia digital.<br />● Cómo trabajan en grupo.<br />Los resultados servirán para adaptar futuras actividades y reforzar aquellos contenidos o habilidades que necesiten mayor apoyo.<br /></p>\n<p><strong>Posibles variables y atención a la diversidad</strong><br />● Adaptaré la exposición oral para alumnado con dificultades comunicativas.</p>\n<p>● Permitiré apoyos visuales y lectura guiada.</p>\n<p>● Valoraré especialmente el esfuerzo y la participación según las características individuales del alumnado.</p>\n<p><br /></p>\n<h1><strong>2. DIANA DE AUTOEVALUACIÓN</strong></h1>\n<p><strong>¿Cuándo la utilizaré?</strong><br />Al finalizar la Situación de Aprendizaje.</p>\n<p><strong>¿Qué evaluaré?</strong><br />● Participación.<br />● Trabajo en equipo.<br />● Uso responsable de herramientas digitales.<br />● Comprensión de los contenidos.<br />● Motivación e implicación personal.</p>\n<p><strong>Instrumento</strong><br /><strong>DIANA DE AUTOEVALUACIÓN</strong><br />Valoro del 1 al 4:<br />● He aprendido cosas nuevas sobre los animales.<br />● Sé diferenciar distintos hábitats.<br />● He trabajado bien con mi grupo.<br />● He utilizado correctamente Canva y otras herramientas digitales.<br />● He participado activamente en las actividades.<br />● He respetado a mis compañeros y compañeras.<br />(1 = Necesito mejorar / 4 = Lo hago muy bien)</p>\n<p><strong>¿Cómo obtendré los datos?</strong><br />El alumnado completará la diana de forma individual y posteriormente realizaremos una pequeña reflexión grupal.</p>\n<p><strong>¿Cómo analizaré los resultados?</strong><br />La autoevaluación me permitirá conocer:<br />● Cómo percibe el alumnado su propio aprendizaje.<br />● Qué actividades les han resultado más motivadoras.<br />● Qué dificultades consideran que han tenido.<br />Además, podré comparar esta información con la observación docente y las producciones realizadas, realizando así una triangulación de datos.</p>\n<p><strong>Posibles variables y atención a la diversidad</strong><br />● Explicaré previamente cómo completar la diana.<br />● Utilizaré ejemplos visuales y lenguaje sencillo.<br />● El alumnado con dificultades lectoras podrá realizarla oralmente.</p>\n<p><br /></p>\n<p><br /></p>\n<h1><strong>3. CUESTIONARIO DIGITAL FINAL</strong></h1>\n<p><strong>¿Cuándo la utilizaré?</strong><br />En la última sesión como actividad de repaso y evaluación final.</p>\n<p><br /><strong>¿Qué evaluaré?</strong><br />● Clasificación de animales.<br />● Hábitats.<br />● Alimentación.<br />● Comprensión de conceptos básicos trabajados durante la SdA.</p>\n<p><strong>Herramienta digital</strong><br />Kahoot.</p>\n<p><strong>¿Cómo obtendré los datos?</strong><br />La plataforma generará automáticamente resultados individuales y grupales.</p>\n<p><strong>¿Cómo analizaré los resultados?</strong><br />Los datos permitirán comprobar:<br />● Qué contenidos están adquiridos.<br />● Qué errores se repiten con mayor frecuencia.<br />● Qué alumnado necesita refuerzo.<br />También me ayudarán a valorar si las actividades propuestas han sido adecuadas o si debo modifi car aspectos metodológicos en futuras situaciones de aprendizaje.</p>\n<p><br /><strong>Posibles variables y atención a la diversidad</strong><br />● Lectura conjunta de preguntas si fuese necesario.<br />● Tiempo fl exible para responder.<br />● Posibilidad de realizar el cuestionario en parejas cooperativas.<br />● Adaptación del número de preguntas según necesidades específi cas.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779787240999-bxq04cuoz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRÉDITOS</pageName>
+  <odeNavStructureOrder>18</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779787240999-bxq04cuoz</odePageId>
+      <odeBlockId>block-1779787246166-nv0ot8xcl</odeBlockId>
+      <blockName>CRÉDITOS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779787240999-bxq04cuoz</odePageId>
+          <odeBlockId>block-1779787246166-nv0ot8xcl</odeBlockId>
+          <odeIdeviceId>idevice-1779787246164-xtphxo9dg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autoría: Julia Aguilera Yébenes</p>
+<p>Descripción: Proyecto para el curso de Competencia Digital Docente nivel B2".</p>
+<p>Licencia: Creative commons</p>
+<p>Recursos utilizados: </p>
+<ul>
+<li>Canva</li>
+<li>Padlet</li>
+<li>Symbaloo</li>
+<li>Liveworksheet</li>
+<li>Wordwall</li>
+<li>eXeLearning</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779787246164-xtphxo9dg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autoría: Julia Aguilera Yébenes</p>\n<p>Descripción: Proyecto para el curso de Competencia Digital Docente nivel B2\".</p>\n<p>Licencia: Creative commons</p>\n<p>Recursos utilizados: </p>\n<ul>\n<li>Canva</li>\n<li>Padlet</li>\n<li>Symbaloo</li>\n<li>Liveworksheet</li>\n<li>Wordwall</li>\n<li>eXeLearning</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
